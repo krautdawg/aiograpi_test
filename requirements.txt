@@ -1,0 +1,4 @@
+aiograpi
+pytest
+pytest-asyncio
+httpx
